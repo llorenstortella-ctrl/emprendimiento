@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<!-- saved from url=(0057)file:///Users/llorenctortella/Downloads/index.html#inicio -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Elite Revalue — Revalorización inmobiliaria premium en Mallorca. Property revaluation specialists in Mallorca.">
+<title>Elite Revalue — Mallorca</title>
+<link href="./Elite Revalue — Mallorca_files/css2" rel="stylesheet">
+<style>
+:root{--gold:#C9A84C;--gold-light:#E2C97E;--black:#0A0A0A;--dark:#111111;--dark2:#1A1A1A;--dark3:#222222;--white:#F8F5EF;--grey:#888880}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',sans-serif;background:var(--black);color:var(--white);overflow-x:hidden;cursor:none}
+
+/* CURSOR */
+.cursor{position:fixed;width:8px;height:8px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:transform 0.15s}
+.cursor-ring{position:fixed;width:36px;height:36px;border:1px solid rgba(201,168,76,0.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width 0.3s,height 0.3s}
+@media(hover:none){.cursor,.cursor-ring{display:none}body{cursor:auto}}
+
+/* LANG */
+.lang-switcher{display:flex;align-items:center;gap:2px;background:rgba(255,255,255,0.06);border:1px solid rgba(201,168,76,0.2);padding:2px}
+.lang-btn{font-family:'Montserrat',sans-serif;font-size:10px;font-weight:600;letter-spacing:2px;padding:6px 12px;border:none;background:transparent;color:var(--grey);cursor:pointer;transition:all 0.3s;text-transform:uppercase}
+.lang-btn.active{background:var(--gold);color:var(--black)}
+.lang-btn:hover:not(.active){color:var(--white)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:28px 60px;display:flex;align-items:center;justify-content:space-between;transition:all 0.4s;background:linear-gradient(to bottom,rgba(10,10,10,0.95),transparent)}
+nav.scrolled{background:rgba(10,10,10,0.97)!important;backdrop-filter:blur(12px);padding:18px 60px}
+.nav-left{display:flex;align-items:center;gap:48px}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:300;letter-spacing:4px;color:var(--white);text-decoration:none}
+.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--grey);text-decoration:none;transition:color 0.3s}
+.nav-links a:hover{color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:20px}
+.nav-cta{font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);padding:10px 24px;text-decoration:none;transition:background 0.3s,color 0.3s}
+.nav-cta:hover{background:var(--gold);color:var(--black)}
+
+/* HAMBURGER */
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.hamburger span{display:block;width:24px;height:1px;background:var(--white);transition:transform 0.3s,opacity 0.3s}
+.hamburger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;inset:0;z-index:99;background:rgba(10,10,10,0.98);flex-direction:column;align-items:center;justify-content:center;gap:32px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:var(--white);text-decoration:none;letter-spacing:2px;transition:color 0.3s}
+.mobile-menu a:hover{color:var(--gold)}
+.mobile-menu .m-cta{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:500;letter-spacing:3px;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);padding:12px 28px;margin-top:8px}
+.mobile-lang{display:flex;gap:8px;margin-top:8px}
+.mobile-lang button{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;letter-spacing:2px;padding:8px 20px;border:1px solid rgba(201,168,76,0.3);background:transparent;color:var(--grey);cursor:pointer;text-transform:uppercase;transition:all 0.3s}
+.mobile-lang button.active{background:var(--gold);color:var(--black);border-color:var(--gold)}
+
+/* HERO */
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,rgba(10,10,10,0.92) 0%,rgba(10,10,10,0.70) 50%,rgba(10,10,10,0.88) 100%),url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1800&q=80') center/cover no-repeat}
+.hero-texture{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23C9A84C' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.hero-line{position:absolute;top:0;right:200px;width:1px;height:100%;background:linear-gradient(to bottom,transparent,rgba(201,168,76,0.3) 30%,rgba(201,168,76,0.3) 70%,transparent)}
+.hero-content{position:relative;padding:0 60px;max-width:900px;animation:fadeUp 1.2s ease forwards;opacity:0}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.hero-tag{display:inline-flex;align-items:center;gap:12px;font-size:10px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:32px;animation:fadeUp 1.2s ease 0.2s forwards;opacity:0}
+.hero-tag::before{content:'';display:block;width:40px;height:1px;background:var(--gold)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,7vw,96px);font-weight:300;line-height:1.0;letter-spacing:-1px;margin-bottom:28px;animation:fadeUp 1.2s ease 0.4s forwards;opacity:0}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{font-size:13px;font-weight:300;letter-spacing:1px;line-height:1.9;color:rgba(248,245,239,0.65);max-width:500px;margin-bottom:52px;animation:fadeUp 1.2s ease 0.6s forwards;opacity:0}
+.hero-actions{display:flex;align-items:center;gap:36px;flex-wrap:wrap;animation:fadeUp 1.2s ease 0.8s forwards;opacity:0}
+.btn-primary{background:var(--gold);color:var(--black);padding:16px 40px;font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;text-decoration:none;transition:background 0.3s,transform 0.2s;display:inline-block}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}
+.btn-ghost{font-size:11px;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--white);text-decoration:none;display:flex;align-items:center;gap:10px;opacity:0.7;transition:opacity 0.3s}
+.btn-ghost:hover{opacity:1}
+.btn-ghost::after{content:'→';font-size:16px}
+.hero-stats{position:absolute;right:60px;bottom:80px;display:flex;flex-direction:column;gap:32px;animation:fadeUp 1.2s ease 1s forwards;opacity:0}
+.stat{text-align:right;border-right:1px solid rgba(201,168,76,0.3);padding-right:20px}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:300;color:var(--gold);line-height:1}
+.stat-label{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--grey);margin-top:4px}
+.scroll-ind{position:absolute;bottom:40px;left:60px;display:flex;align-items:center;gap:12px;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--grey);animation:fadeUp 1.2s ease 1.2s forwards;opacity:0}
+.scroll-line{width:60px;height:1px;background:var(--grey);position:relative;overflow:hidden}
+.scroll-line::after{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:var(--gold);animation:sl 2s ease infinite}
+@keyframes sl{to{left:100%}}
+
+/* SECTION BASE */
+section{padding:120px 60px}
+.section-tag{display:inline-flex;align-items:center;gap:12px;font-size:10px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+.section-tag::before{content:'';width:30px;height:1px;background:var(--gold)}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,4.5vw,64px);font-weight:300;line-height:1.1}
+h2 em{font-style:italic;color:var(--gold)}
+.divider{width:100%;height:1px;background:linear-gradient(to right,transparent,rgba(201,168,76,0.4),transparent)}
+
+/* PROCESO */
+.how{background:var(--dark);position:relative;overflow:hidden}
+.how::before{content:attr(data-bg);position:absolute;top:40px;right:-20px;font-family:'Cormorant Garamond',serif;font-size:160px;font-weight:300;color:rgba(201,168,76,0.04);letter-spacing:20px;pointer-events:none;white-space:nowrap}
+.how-header{max-width:600px;margin-bottom:80px}
+.how-header p{margin-top:20px;font-size:13px;line-height:1.9;color:var(--grey)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.steps::before{content:'';position:absolute;top:28px;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,rgba(201,168,76,0.3) 10%,rgba(201,168,76,0.3) 90%,transparent)}
+.step{padding:60px 40px 40px 0;opacity:0;transform:translateY(20px);transition:opacity 0.6s,transform 0.6s}
+.step.visible{opacity:1;transform:none}
+.step-num{font-family:'Cormorant Garamond',serif;font-size:13px;color:var(--gold);letter-spacing:2px;margin-bottom:32px;display:flex;align-items:center}
+.step-num::before{content:'';display:inline-block;width:8px;height:8px;border:1px solid var(--gold);border-radius:50%;margin-right:12px;background:var(--gold)}
+.step h3{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:400;margin-bottom:16px}
+.step p{font-size:12px;line-height:1.8;color:var(--grey)}
+
+/* MODELO */
+.model{background:var(--dark2)}
+.model-inner{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:start}
+.model-left p{font-size:13px;line-height:1.9;color:var(--grey);margin:24px 0 0}
+.model-highlight{background:linear-gradient(135deg,rgba(201,168,76,0.1),rgba(201,168,76,0.05));border:1px solid rgba(201,168,76,0.2);padding:32px;margin-top:32px}
+.model-highlight p{font-family:'Cormorant Garamond',serif;font-size:20px;font-style:italic;color:var(--white);line-height:1.5;margin:0}
+.model-highlight span{color:var(--gold)}
+.model-right{display:flex;flex-direction:column;gap:2px}
+.model-card{background:var(--dark3);padding:32px;border-left:2px solid transparent;transition:border-color 0.3s,background 0.3s}
+.model-card:hover{border-left-color:var(--gold);background:rgba(201,168,76,0.05)}
+.model-card-icon{font-size:22px;margin-bottom:12px}
+.model-card h4{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:400;margin-bottom:8px}
+.model-card p{font-size:12px;line-height:1.7;color:var(--grey);margin:0}
+
+/* NÚMEROS */
+.numbers{background:var(--gold);padding:80px 60px;display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.number-item{text-align:center}
+.number-item-num{font-family:'Cormorant Garamond',serif;font-size:64px;font-weight:300;color:var(--black);line-height:1}
+.number-item-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(10,10,10,0.65);margin-top:8px}
+
+/* NOSOTROS */
+.about{background:var(--black);position:relative;overflow:hidden}
+.about::before{content:attr(data-bg);position:absolute;bottom:-20px;left:-20px;font-family:'Cormorant Garamond',serif;font-size:160px;font-weight:300;color:rgba(201,168,76,0.04);letter-spacing:20px;pointer-events:none;white-space:nowrap}
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:start;position:relative}
+.about-left p{font-size:13px;line-height:1.9;color:var(--grey);margin:24px 0 40px}
+.about-values{display:flex;flex-direction:column;gap:24px}
+.about-value{display:flex;gap:24px;align-items:flex-start;padding:24px;border:1px solid rgba(255,255,255,0.06);transition:border-color 0.3s,background 0.3s}
+.about-value:hover{border-color:rgba(201,168,76,0.2);background:rgba(201,168,76,0.03)}
+.about-value-num{font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:300;color:rgba(201,168,76,0.2);line-height:1;flex-shrink:0;width:60px}
+.about-value-text h4{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:400;margin-bottom:8px;color:var(--white)}
+.about-value-text p{font-size:12px;line-height:1.7;color:var(--grey)}
+.about-right{display:flex;flex-direction:column;gap:0}
+.about-manifesto{background:var(--dark);padding:48px;border-left:3px solid var(--gold);margin-bottom:40px}
+.about-manifesto p{font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;line-height:1.6;color:var(--white)}
+.about-manifesto span{color:var(--gold)}
+.about-pillars{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.about-pillar{background:var(--dark2);padding:28px;text-align:center;transition:background 0.3s}
+.about-pillar:hover{background:rgba(201,168,76,0.06)}
+.about-pillar-icon{font-size:28px;margin-bottom:12px}
+.about-pillar h5{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:400;margin-bottom:6px;color:var(--white)}
+.about-pillar p{font-size:11px;line-height:1.6;color:var(--grey)}
+
+/* CASOS */
+.cases{background:var(--dark)}
+.cases-header{max-width:600px;margin-bottom:72px}
+.cases-header p{margin-top:20px;font-size:13px;line-height:1.9;color:var(--grey)}
+.cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.case-card{background:var(--dark2);overflow:hidden;position:relative;transition:transform 0.3s}
+.case-card:hover{transform:translateY(-4px)}
+.case-img{width:100%;height:220px;object-fit:cover;filter:grayscale(30%);transition:filter 0.4s,transform 0.4s;display:block}
+.case-card:hover .case-img{filter:grayscale(0%);transform:scale(1.03)}
+.case-body{padding:28px}
+.case-location{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.case-title{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:400;margin-bottom:16px;color:var(--white)}
+.case-numbers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:20px;padding:16px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06)}
+.case-num-item{text-align:center}
+.case-num{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:300;color:var(--gold);line-height:1}
+.case-num-label{font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:var(--grey);margin-top:4px}
+.case-desc{font-size:11px;line-height:1.7;color:var(--grey)}
+.case-badge{position:absolute;top:16px;right:16px;background:var(--gold);color:var(--black);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:6px 12px}
+.cases-disclaimer{margin-top:32px;font-size:10px;letter-spacing:1px;color:rgba(136,136,128,0.6);text-align:center;font-style:italic}
+
+/* TESTIMONIALS */
+.testimonials{background:var(--black);padding:120px 60px}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:64px}
+.testi-card{background:var(--dark2);padding:40px;position:relative;border-top:2px solid transparent;transition:border-color 0.3s}
+.testi-card:hover{border-top-color:var(--gold)}
+.testi-card::before{content:'"';font-family:'Cormorant Garamond',serif;font-size:80px;color:rgba(201,168,76,0.15);line-height:0.8;display:block;margin-bottom:20px}
+.testi-card p{font-family:'Cormorant Garamond',serif;font-size:17px;font-style:italic;line-height:1.6;color:rgba(248,245,239,0.85);margin-bottom:24px}
+.testi-author{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.testi-origin{font-size:10px;letter-spacing:1px;color:var(--grey);margin-top:4px}
+
+/* CONTACTO */
+.contact{background:var(--dark2);display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:start}
+.contact-left p{font-size:13px;line-height:1.9;color:var(--grey);margin:24px 0 40px}
+.contact-info{display:flex;flex-direction:column;gap:20px}
+.contact-item{display:flex;align-items:center;gap:16px;font-size:12px;color:var(--white);text-decoration:none;transition:color 0.3s}
+.contact-item:hover{color:var(--gold)}
+.contact-item-icon{width:36px;height:36px;border:1px solid rgba(201,168,76,0.3);display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+
+/* WA */
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:200;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform 0.3s;animation:waPulse 2.5s ease infinite}
+.wa-float:hover{transform:scale(1.1)}
+@keyframes waPulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,0.4)}50%{box-shadow:0 4px 28px rgba(37,211,102,0.7)}}
+.wa-float svg{width:28px;height:28px;fill:white}
+.wa-tooltip{position:absolute;right:66px;top:50%;transform:translateY(-50%);background:var(--dark2);color:var(--white);font-size:11px;letter-spacing:1px;padding:8px 14px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity 0.3s}
+.wa-float:hover .wa-tooltip{opacity:1}
+
+/* FORM */
+.contact-form{display:flex;flex-direction:column;gap:16px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-group{display:flex;flex-direction:column;gap:8px}
+label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--grey)}
+input,textarea,select{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);color:var(--white);padding:14px 16px;font-family:'Montserrat',sans-serif;font-size:12px;outline:none;transition:border-color 0.3s;width:100%}
+input:focus,textarea:focus,select:focus{border-color:var(--gold)}
+textarea{resize:vertical;min-height:100px}
+select option{background:var(--dark2)}
+::placeholder{color:rgba(255,255,255,0.25)}
+.form-submit{background:var(--gold);color:var(--black);border:none;padding:16px 40px;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;cursor:pointer;transition:background 0.3s,transform 0.2s;align-self:flex-start}
+.form-submit:hover{background:var(--gold-light);transform:translateY(-1px)}
+.form-submit:disabled{opacity:0.6;cursor:not-allowed;transform:none}
+
+/* TOAST */
+.toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--dark2);border:1px solid var(--gold);color:var(--white);padding:16px 28px;font-size:12px;letter-spacing:1px;opacity:0;pointer-events:none;transition:opacity 0.4s,transform 0.4s;z-index:300;display:flex;align-items:center;gap:10px}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.toast-icon{color:var(--gold)}
+
+/* FOOTER */
+footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.06);padding:48px 60px;display:flex;align-items:center;justify-content:space-between}
+.footer-logo{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:300;letter-spacing:4px;color:var(--white)}
+.footer-logo span{color:var(--gold)}
+.footer-copy{font-size:10px;letter-spacing:1.5px;color:var(--grey)}
+.footer-links{display:flex;gap:24px}
+.footer-links a{font-size:10px;letter-spacing:1.5px;color:var(--grey);text-decoration:none;transition:color 0.3s}
+.footer-links a:hover{color:var(--gold)}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .cases-grid{grid-template-columns:1fr 1fr}
+  .testi-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+  nav{padding:20px 24px} nav.scrolled{padding:14px 24px}
+  .nav-links,.nav-cta{display:none} .hamburger{display:flex} .nav-left{gap:0}
+  section{padding:80px 24px}
+  .hero-content{padding:0 24px} .hero-line,.scroll-ind{display:none}
+  .hero-stats{right:24px;bottom:60px;gap:20px} .stat-num{font-size:28px}
+  .steps{grid-template-columns:1fr 1fr} .steps::before{display:none}
+  .model-inner{grid-template-columns:1fr;gap:48px}
+  .numbers{grid-template-columns:repeat(2,1fr);padding:60px 24px} .number-item-num{font-size:44px}
+  .about-inner{grid-template-columns:1fr;gap:48px}
+  .cases-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr;gap:48px;padding:80px 24px} .form-row{grid-template-columns:1fr}
+  footer{flex-direction:column;gap:20px;text-align:center;padding:40px 24px} .footer-links{justify-content:center}
+  .wa-float{bottom:20px;right:20px;width:50px;height:50px}
+  .about-pillars{grid-template-columns:1fr}
+}
+@media(max-width:500px){
+  .steps{grid-template-columns:1fr} .hero h1{font-size:42px} .hero-stats{display:none}
+  .hero-actions{flex-direction:column;align-items:flex-start;gap:20px}
+  .numbers{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor" style="left: 836px; top: 437px; transform: translate(-50%, -50%) scale(1);"></div>
+<div class="cursor-ring" id="cursorRing" style="left: 834.652px; top: 436.308px; width: 36px; height: 36px;"></div>
+<div class="toast" id="toast"><span class="toast-icon">✦</span><span id="toastMsg"></span></div>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/34600000000?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20un%20an%C3%A1lisis%20gratuito%20de%20mi%20propiedad." class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <span class="wa-tooltip" id="waTooltip">Escríbenos por WhatsApp</span>
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+</a>
+
+<!-- Menú móvil -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="file:///Users/llorenctortella/Downloads/index.html#inicio" data-key="nav_home" onclick="closeMobile()">Inicio</a>
+  <a href="file:///Users/llorenctortella/Downloads/index.html#proceso" data-key="nav_process" onclick="closeMobile()">Proceso</a>
+  <a href="file:///Users/llorenctortella/Downloads/index.html#modelo" data-key="nav_model" onclick="closeMobile()">Modelo</a>
+  <a href="file:///Users/llorenctortella/Downloads/index.html#nosotros" data-key="nav_about" onclick="closeMobile()">Nosotros</a>
+  <a href="file:///Users/llorenctortella/Downloads/index.html#casos" data-key="nav_cases" onclick="closeMobile()">Casos</a>
+  <a href="file:///Users/llorenctortella/Downloads/index.html#contacto" data-key="nav_contact" onclick="closeMobile()">Contacto</a>
+  <a href="file:///Users/llorenctortella/Downloads/index.html#contacto" class="m-cta" data-key="nav_cta" onclick="closeMobile()">Analizar mi vivienda</a>
+  <div class="mobile-lang">
+    <button onclick="setLang(&#39;es&#39;);closeMobile()" id="mobileLangEs" class="">ES</button>
+    <button onclick="setLang(&#39;en&#39;);closeMobile()" id="mobileLangEn">EN</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav" class="">
+  <div class="nav-left">
+    <a href="file:///Users/llorenctortella/Downloads/index.html#inicio" class="nav-logo">ELITE <span>REVALUE</span></a>
+    <ul class="nav-links">
+      <li><a href="file:///Users/llorenctortella/Downloads/index.html#inicio" data-key="nav_home">Inicio</a></li>
+      <li><a href="file:///Users/llorenctortella/Downloads/index.html#proceso" data-key="nav_process">Proceso</a></li>
+      <li><a href="file:///Users/llorenctortella/Downloads/index.html#modelo" data-key="nav_model">Modelo</a></li>
+      <li><a href="file:///Users/llorenctortella/Downloads/index.html#nosotros" data-key="nav_about">Nosotros</a></li>
+      <li><a href="file:///Users/llorenctortella/Downloads/index.html#casos" data-key="nav_cases">Casos</a></li>
+      <li><a href="file:///Users/llorenctortella/Downloads/index.html#contacto" data-key="nav_contact">Contacto</a></li>
+    </ul>
+  </div>
+  <div class="nav-right">
+    <div class="lang-switcher">
+      <button class="lang-btn" onclick="setLang(&#39;es&#39;)" id="langEs">ES</button>
+      <button class="lang-btn" onclick="setLang(&#39;en&#39;)" id="langEn">EN</button>
+    </div>
+    <a href="file:///Users/llorenctortella/Downloads/index.html#contacto" class="nav-cta" data-key="nav_cta">Analizar mi vivienda</a>
+    <button class="hamburger" id="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div><div class="hero-texture"></div><div class="hero-line"></div>
+  <div class="hero-content">
+    <div class="hero-tag" data-key="hero_tag">Mallorca · Revalorización Premium</div>
+    <h1 data-key="hero_h1">Tu vivienda<br>merece <em>más</em><br>de lo que crees</h1>
+    <p class="hero-sub" data-key="hero_sub">Analizamos tu propiedad, ejecutamos las mejoras clave y la vendemos por encima del precio de mercado. Sin coste inicial. Solo compartimos el incremento de valor que generamos juntos.</p>
+    <div class="hero-actions">
+      <a href="file:///Users/llorenctortella/Downloads/index.html#contacto" class="btn-primary" data-key="hero_cta1">Solicitar análisis gratuito</a>
+      <a href="file:///Users/llorenctortella/Downloads/index.html#proceso" class="btn-ghost" data-key="hero_cta2">Ver cómo funciona</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">+23%</div><div class="stat-label" data-key="stat1">Incremento medio</div></div>
+    <div class="stat"><div class="stat-num">90d</div><div class="stat-label" data-key="stat2">Tiempo medio de venta</div></div>
+    <div class="stat"><div class="stat-num">0€</div><div class="stat-label" data-key="stat3">Sin coste inicial</div></div>
+  </div>
+  <div class="scroll-ind"><div class="scroll-line"></div><span data-key="scroll">Descubrir</span></div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROCESO -->
+<section class="how" id="proceso" data-bg="PROCESO">
+  <div class="how-header">
+    <div class="section-tag" data-key="proc_tag">El proceso</div>
+    <h2 data-key="proc_h2">Cuatro pasos hacia<br>el <em>precio real</em> de tu propiedad</h2>
+    <p data-key="proc_sub">Un método estructurado, transparente y orientado a maximizar el valor de tu activo inmobiliario en Mallorca.</p>
+  </div>
+  <div class="steps">
+    <div class="step visible" data-delay="0"><div class="step-num">01</div><h3 data-key="s1_h">Análisis del inmueble</h3><p data-key="s1_p">Evaluamos tu propiedad y determinamos el precio base real según mercado. Sin inflaciones ni falsas expectativas.</p></div>
+    <div class="step visible" data-delay="120"><div class="step-num">02</div><h3 data-key="s2_h">Plan de revalorización</h3><p data-key="s2_p">Definimos qué mejoras ejecutar, cuánto costarán y cuánto valor adicional generará cada una.</p></div>
+    <div class="step visible" data-delay="240"><div class="step-num">03</div><h3 data-key="s3_h">Ejecución y presentación</h3><p data-key="s3_p">Coordinamos y ejecutamos las reformas. Preparamos la propiedad para impactar al comprador desde el primer segundo.</p></div>
+    <div class="step visible" data-delay="360"><div class="step-num">04</div><h3 data-key="s4_h">Venta y reparto</h3><p data-key="s4_p">Gestionamos la venta al precio objetivo. El incremento generado se reparte entre propietario y Elite Revalue.</p></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- MODELO -->
+<section class="model" id="modelo">
+  <div class="model-inner">
+    <div class="model-left">
+      <div class="section-tag" data-key="mod_tag">El modelo</div>
+      <h2 data-key="mod_h2">Ganamos cuando<br><em>tú ganas</em></h2>
+      <p data-key="mod_sub">No cobramos honorarios por adelantado. Nuestra rentabilidad depende directamente del valor adicional que generamos para ti.</p>
+      <div class="model-highlight"><p data-key="mod_quote">Si no conseguimos vender por encima del precio base, <span>no obtenemos nada</span>. Así de claro.</p></div>
+    </div>
+    <div class="model-right">
+      <div class="model-card"><div class="model-card-icon">📊</div><h4 data-key="c1_h">Análisis de precio base</h4><p data-key="c1_p">Fijamos el valor real según comparables reales en Mallorca. Sin estimaciones optimistas.</p></div>
+      <div class="model-card"><div class="model-card-icon">🔨</div><h4 data-key="c2_h">Ejecución de mejoras</h4><p data-key="c2_p">Solo reformas con retorno probado. El propietario financia, nosotros gestionamos con calidad premium.</p></div>
+      <div class="model-card"><div class="model-card-icon">📈</div><h4 data-key="c3_h">Precio objetivo</h4><p data-key="c3_p">Precio de venta alcanzable respaldado por datos reales. No vendemos humo.</p></div>
+      <div class="model-card"><div class="model-card-icon">🤝</div><h4 data-key="c4_h">Reparto del incremento</h4><p data-key="c4_p">La diferencia entre precio base y precio final se reparte según acuerdo previo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NÚMEROS -->
+<div class="numbers">
+  <div class="number-item"><div class="number-item-num">+23%</div><div class="number-item-label" data-key="n1">Incremento medio de valor</div></div>
+  <div class="number-item"><div class="number-item-num">90d</div><div class="number-item-label" data-key="n2">Tiempo medio de venta</div></div>
+  <div class="number-item"><div class="number-item-num">0€</div><div class="number-item-label" data-key="n3">Coste inicial para el propietario</div></div>
+  <div class="number-item"><div class="number-item-num">100%</div><div class="number-item-label" data-key="n4">Alineación de intereses</div></div>
+</div>
+
+<div class="divider"></div>
+
+<!-- NOSOTROS -->
+<section class="about" id="nosotros" data-bg="ELITE">
+  <div class="about-inner">
+    <div class="about-left">
+      <div class="section-tag" data-key="ab_tag">Nosotros</div>
+      <h2 data-key="ab_h2">Un equipo alineado<br>con <em>tu resultado</em></h2>
+      <p data-key="ab_sub">Somos especialistas en revalorización inmobiliaria con experiencia real en el mercado de Mallorca. No somos una agencia tradicional. Somos un socio estratégico que solo gana cuando tú ganas más.</p>
+      <div class="about-values">
+        <div class="about-value">
+          <div class="about-value-num">01</div>
+          <div class="about-value-text"><h4 data-key="av1_h">Honestidad radical</h4><p data-key="av1_p">Si el precio base no cuadra o la operación no tiene margen real, lo decimos antes de empezar.</p></div>
+        </div>
+        <div class="about-value">
+          <div class="about-value-num">02</div>
+          <div class="about-value-text"><h4 data-key="av2_h">Datos, no opiniones</h4><p data-key="av2_p">Cada decisión se basa en comparables reales y datos de mercado actuales. No trabajamos con estimaciones optimistas.</p></div>
+        </div>
+        <div class="about-value">
+          <div class="about-value-num">03</div>
+          <div class="about-value-text"><h4 data-key="av3_h">Ejecución impecable</h4><p data-key="av3_p">Gestionamos todo el proceso de principio a fin. El propietario no tiene que preocuparse de nada.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="about-right">
+      <div class="about-manifesto">
+        <p data-key="ab_manifesto">"El mercado inmobiliario de Mallorca tiene un potencial enorme. Pero ese potencial solo se materializa con la estrategia correcta, las mejoras adecuadas y la presentación <span>que el comprador espera ver.</span>"</p>
+      </div>
+      <div class="about-pillars">
+        <div class="about-pillar"><div class="about-pillar-icon">🏝️</div><h5 data-key="ap1_h">Mercado local</h5><p data-key="ap1_p">Conocimiento profundo del mercado de Mallorca y sus zonas de mayor demanda internacional.</p></div>
+        <div class="about-pillar"><div class="about-pillar-icon">🌍</div><h5 data-key="ap2_h">Visión internacional</h5><p data-key="ap2_p">Entendemos al comprador alemán, británico y escandinavo. Presentamos la propiedad para ellos.</p></div>
+        <div class="about-pillar"><div class="about-pillar-icon">📐</div><h5 data-key="ap3_h">Precisión financiera</h5><p data-key="ap3_p">Cada operación se analiza con rigor antes de entrar. Si los números no cuadran, no avanzamos.</p></div>
+        <div class="about-pillar"><div class="about-pillar-icon">⚡</div><h5 data-key="ap4_h">Agilidad</h5><p data-key="ap4_p">Sin burocracia innecesaria. Análisis rápido, decisión clara y ejecución sin demoras.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CASOS DE ÉXITO -->
+<section class="cases" id="casos">
+  <div class="cases-header">
+    <div class="section-tag" data-key="cs_tag">Casos de éxito</div>
+    <h2 data-key="cs_h2">Operaciones reales,<br>resultados <em>concretos</em></h2>
+    <p data-key="cs_sub">Cada operación empieza con un análisis honesto y termina con una venta que supera las expectativas del propietario.</p>
+  </div>
+  <div class="cases-grid">
+    <div class="case-card">
+      <div class="case-badge" data-key="badge_sold">Vendido</div>
+      <img class="case-img" src="./Elite Revalue — Mallorca_files/photo-1613977257363-707ba9348227" alt="Apartamento Palma" loading="lazy">
+      <div class="case-body">
+        <div class="case-location" data-key="loc1">Palma de Mallorca · Eixample</div>
+        <div class="case-title" data-key="ct1">Apartamento 3 habitaciones</div>
+        <div class="case-numbers">
+          <div class="case-num-item"><div class="case-num">320K</div><div class="case-num-label" data-key="cn_base">Precio base</div></div>
+          <div class="case-num-item"><div class="case-num">18K</div><div class="case-num-label" data-key="cn_inv">Inversión</div></div>
+          <div class="case-num-item"><div class="case-num">395K</div><div class="case-num-label" data-key="cn_sale">Venta final</div></div>
+        </div>
+        <p class="case-desc" data-key="cd1">Cocina renovada, baños actualizados y home staging completo. Vendido en 67 días a compradores alemanes.</p>
+      </div>
+    </div>
+    <div class="case-card">
+      <div class="case-badge" data-key="badge_sold">Vendido</div>
+      <img class="case-img" src="./Elite Revalue — Mallorca_files/photo-1582268611958-ebfd161ef9cf" alt="Villa Calvià" loading="lazy">
+      <div class="case-body">
+        <div class="case-location" data-key="loc2">Calvià · Santa Ponça</div>
+        <div class="case-title" data-key="ct2">Villa con piscina</div>
+        <div class="case-numbers">
+          <div class="case-num-item"><div class="case-num">780K</div><div class="case-num-label" data-key="cn_base">Precio base</div></div>
+          <div class="case-num-item"><div class="case-num">42K</div><div class="case-num-label" data-key="cn_inv">Inversión</div></div>
+          <div class="case-num-item"><div class="case-num">995K</div><div class="case-num-label" data-key="cn_sale">Venta final</div></div>
+        </div>
+        <p class="case-desc" data-key="cd2">Reforma integral de exteriores, paisajismo y actualización de interiores. Comprador británico. 94 días en mercado.</p>
+      </div>
+    </div>
+    <div class="case-card">
+      <div class="case-badge" data-key="badge_sold">Vendido</div>
+      <img class="case-img" src="./Elite Revalue — Mallorca_files/photo-1512917774080-9991f1c4c750" alt="Casa Sóller" loading="lazy">
+      <div class="case-body">
+        <div class="case-location" data-key="loc3">Sóller · Casco histórico</div>
+        <div class="case-title" data-key="ct3">Casa de pueblo reformada</div>
+        <div class="case-numbers">
+          <div class="case-num-item"><div class="case-num">450K</div><div class="case-num-label" data-key="cn_base">Precio base</div></div>
+          <div class="case-num-item"><div class="case-num">28K</div><div class="case-num-label" data-key="cn_inv">Inversión</div></div>
+          <div class="case-num-item"><div class="case-num">570K</div><div class="case-num-label" data-key="cn_sale">Venta final</div></div>
+        </div>
+        <p class="case-desc" data-key="cd3">Restauración de elementos originales, nueva cocina y terraza. Comprador austriaco. 78 días hasta firma.</p>
+      </div>
+    </div>
+  </div>
+  <p class="cases-disclaimer" data-key="cs_disclaimer">* Casos representativos basados en operaciones del mercado de Mallorca. Los datos específicos se facilitarán en el análisis personalizado.</p>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonios">
+  <div class="section-tag" data-key="ts_tag">Testimonios</div>
+  <h2 data-key="ts_h2">Lo que dicen<br>nuestros <em>propietarios</em></h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <p data-key="t1_q">"Llevaba ocho meses con la propiedad en el mercado. Tras trabajar con Elite Revalue la vendimos en menos de tres meses por un precio que no esperábamos conseguir."</p>
+      <div class="testi-author" data-key="t1_a">M. Hoffmann</div>
+      <div class="testi-origin" data-key="t1_o">Propietario alemán · Palma</div>
+    </div>
+    <div class="testi-card">
+      <p data-key="t2_q">"Lo que más me convenció fue su honestidad desde el principio. Me dijeron exactamente qué iban a hacer, cuánto iba a costar y cuánto podría obtener. Y cumplieron."</p>
+      <div class="testi-author" data-key="t2_a">S. Williams</div>
+      <div class="testi-origin" data-key="t2_o">Propietaria británica · Calvià</div>
+    </div>
+    <div class="testi-card">
+      <p data-key="t3_q">"Tenía dudas sobre invertir en reformas sin saber si recuperaría el dinero. El análisis fue tan claro que la decisión fue fácil. Vendimos un 27% por encima del precio base."</p>
+      <div class="testi-author" data-key="t3_a">K. Brunner</div>
+      <div class="testi-origin" data-key="t3_o">Propietario austriaco · Sóller</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACTO -->
+<section class="contact" id="contacto">
+  <div class="contact-left">
+    <div class="section-tag" data-key="ct_tag">Contacto</div>
+    <h2 data-key="ct_h2">Solicita tu análisis<br><em>gratuito</em></h2>
+    <p data-key="ct_sub">Analizamos tu propiedad sin compromiso y te decimos exactamente cuánto valor adicional podemos generar, qué mejoras proponemos y cuáles serían los números de la operación.</p>
+    <div class="contact-info">
+      <a href="https://wa.me/34600000000?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20un%20an%C3%A1lisis%20gratuito%20de%20mi%20propiedad." class="contact-item" id="waLink" target="_blank" rel="noopener">
+        <div class="contact-item-icon">💬</div><span data-key="ct_wa">WhatsApp directo</span>
+      </a>
+      <a href="mailto:hola@eliterevalue.com" class="contact-item">
+        <div class="contact-item-icon">✉</div>hola@eliterevalue.com
+      </a>
+      <a href="tel:+34600000000" class="contact-item">
+        <div class="contact-item-icon">📞</div>+34 600 000 000
+      </a>
+      <div class="contact-item">
+        <div class="contact-item-icon">📍</div>Palma de Mallorca, Islas Baleares
+      </div>
+    </div>
+  </div>
+  <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)" novalidate="">
+    <div class="form-row">
+      <div class="form-group"><label data-key="f_name" for="nombre">Nombre *</label><input type="text" id="nombre" name="nombre" data-ph="ph_name" placeholder="Tu nombre" required=""></div>
+      <div class="form-group"><label data-key="f_phone" for="telefono">Teléfono *</label><input type="tel" id="telefono" name="telefono" placeholder="+34 600 000 000" required=""></div>
+    </div>
+    <div class="form-group"><label data-key="f_email" for="email">Email *</label><input type="email" id="email" name="email" data-ph="ph_email" placeholder="tu@email.com" required=""></div>
+    <div class="form-group"><label data-key="f_loc" for="ubicacion">Ubicación de la propiedad</label><input type="text" id="ubicacion" name="ubicacion" data-ph="ph_loc" placeholder="Ej: Palma, Calvià, Sóller…"></div>
+    <div class="form-group">
+      <label data-key="f_sit" for="situacion">Situación actual</label>
+      <select id="situacion" name="situacion">
+        <option value="" disabled="" selected="" data-key="sit0">Selecciona una opción</option>
+        <option data-key="sit1">Llevo meses sin vender</option>
+        <option data-key="sit2">He recibido ofertas por debajo del precio</option>
+        <option data-key="sit3">Quiero vender próximamente</option>
+        <option data-key="sit4">Solo quiero saber el potencial</option>
+      </select>
+    </div>
+    <div class="form-group"><label data-key="f_msg" for="mensaje">Mensaje (opcional)</label><textarea id="mensaje" name="mensaje" data-ph="ph_msg" placeholder="Cuéntanos algo sobre tu propiedad…"></textarea></div>
+    <button type="submit" class="form-submit" id="submitBtn" data-key="f_submit">Solicitar análisis gratuito</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">ELITE <span>REVALUE</span></div>
+  <div class="footer-copy" data-key="footer_copy">© 2025 Elite Revalue · Todos los derechos reservados</div>
+  <div class="footer-links">
+    <a href="file:///Users/llorenctortella/Downloads/index.html#" data-key="fp">Privacidad</a>
+    <a href="file:///Users/llorenctortella/Downloads/index.html#" data-key="fl">Aviso Legal</a>
+    <a href="file:///Users/llorenctortella/Downloads/index.html#" data-key="fc">Cookies</a>
+  </div>
+</footer>
+
+<script>
+const T = {
+  es:{
+    nav_home:'Inicio',nav_process:'Proceso',nav_model:'Modelo',nav_about:'Nosotros',nav_cases:'Casos',nav_contact:'Contacto',nav_cta:'Analizar mi vivienda',
+    hero_tag:'Mallorca · Revalorización Premium',
+    hero_h1:'Tu vivienda<br>merece <em>más</em><br>de lo que crees',
+    hero_sub:'Analizamos tu propiedad, ejecutamos las mejoras clave y la vendemos por encima del precio de mercado. Sin coste inicial. Solo compartimos el incremento de valor que generamos juntos.',
+    hero_cta1:'Solicitar análisis gratuito',hero_cta2:'Ver cómo funciona',
+    stat1:'Incremento medio',stat2:'Tiempo medio de venta',stat3:'Sin coste inicial',scroll:'Descubrir',
+    proc_tag:'El proceso',proc_h2:'Cuatro pasos hacia<br>el <em>precio real</em> de tu propiedad',
+    proc_sub:'Un método estructurado, transparente y orientado a maximizar el valor de tu activo inmobiliario en Mallorca.',
+    s1_h:'Análisis del inmueble',s1_p:'Evaluamos tu propiedad y determinamos el precio base real según mercado. Sin inflaciones ni falsas expectativas.',
+    s2_h:'Plan de revalorización',s2_p:'Definimos qué mejoras ejecutar, cuánto costarán y cuánto valor adicional generará cada una.',
+    s3_h:'Ejecución y presentación',s3_p:'Coordinamos y ejecutamos las reformas. Preparamos la propiedad para impactar al comprador desde el primer segundo.',
+    s4_h:'Venta y reparto',s4_p:'Gestionamos la venta al precio objetivo. El incremento generado se reparte entre propietario y Elite Revalue.',
+    mod_tag:'El modelo',mod_h2:'Ganamos cuando<br><em>tú ganas</em>',
+    mod_sub:'No cobramos honorarios por adelantado. Nuestra rentabilidad depende directamente del valor adicional que generamos para ti.',
+    mod_quote:'Si no conseguimos vender por encima del precio base, <span>no obtenemos nada</span>. Así de claro.',
+    c1_h:'Análisis de precio base',c1_p:'Fijamos el valor real según comparables reales en Mallorca. Sin estimaciones optimistas.',
+    c2_h:'Ejecución de mejoras',c2_p:'Solo reformas con retorno probado. El propietario financia, nosotros gestionamos con calidad premium.',
+    c3_h:'Precio objetivo',c3_p:'Precio de venta alcanzable respaldado por datos reales. No vendemos humo.',
+    c4_h:'Reparto del incremento',c4_p:'La diferencia entre precio base y precio final se reparte según acuerdo previo.',
+    n1:'Incremento medio de valor',n2:'Tiempo medio de venta',n3:'Coste inicial para el propietario',n4:'Alineación de intereses',
+    ab_tag:'Nosotros',ab_h2:'Un equipo alineado<br>con <em>tu resultado</em>',
+    ab_sub:'Somos especialistas en revalorización inmobiliaria con experiencia real en el mercado de Mallorca. No somos una agencia tradicional. Somos un socio estratégico que solo gana cuando tú ganas más.',
+    av1_h:'Honestidad radical',av1_p:'Si el precio base no cuadra o la operación no tiene margen real, lo decimos antes de empezar.',
+    av2_h:'Datos, no opiniones',av2_p:'Cada decisión se basa en comparables reales y datos de mercado actuales. No trabajamos con estimaciones optimistas.',
+    av3_h:'Ejecución impecable',av3_p:'Gestionamos todo el proceso de principio a fin. El propietario no tiene que preocuparse de nada.',
+    ab_manifesto:'"El mercado inmobiliario de Mallorca tiene un potencial enorme. Pero ese potencial solo se materializa con la estrategia correcta, las mejoras adecuadas y la presentación <span>que el comprador espera ver.</span>"',
+    ap1_h:'Mercado local',ap1_p:'Conocimiento profundo del mercado de Mallorca y sus zonas de mayor demanda internacional.',
+    ap2_h:'Visión internacional',ap2_p:'Entendemos al comprador alemán, británico y escandinavo. Presentamos la propiedad para ellos.',
+    ap3_h:'Precisión financiera',ap3_p:'Cada operación se analiza con rigor antes de entrar. Si los números no cuadran, no avanzamos.',
+    ap4_h:'Agilidad',ap4_p:'Sin burocracia innecesaria. Análisis rápido, decisión clara y ejecución sin demoras.',
+    cs_tag:'Casos de éxito',cs_h2:'Operaciones reales,<br>resultados <em>concretos</em>',
+    cs_sub:'Cada operación empieza con un análisis honesto y termina con una venta que supera las expectativas del propietario.',
+    badge_sold:'Vendido',
+    loc1:'Palma de Mallorca · Eixample',ct1:'Apartamento 3 habitaciones',
+    loc2:'Calvià · Santa Ponça',ct2:'Villa con piscina',
+    loc3:'Sóller · Casco histórico',ct3:'Casa de pueblo reformada',
+    cn_base:'Precio base',cn_inv:'Inversión',cn_sale:'Venta final',
+    cd1:'Cocina renovada, baños actualizados y home staging completo. Vendido en 67 días a compradores alemanes.',
+    cd2:'Reforma integral de exteriores, paisajismo y actualización de interiores. Comprador británico. 94 días en mercado.',
+    cd3:'Restauración de elementos originales, nueva cocina y terraza. Comprador austriaco. 78 días hasta firma.',
+    cs_disclaimer:'* Casos representativos basados en operaciones del mercado de Mallorca. Los datos específicos se facilitarán en el análisis personalizado.',
+    ts_tag:'Testimonios',ts_h2:'Lo que dicen<br>nuestros <em>propietarios</em>',
+    t1_q:'"Llevaba ocho meses con la propiedad en el mercado. Tras trabajar con Elite Revalue la vendimos en menos de tres meses por un precio que no esperábamos conseguir."',
+    t1_a:'M. Hoffmann',t1_o:'Propietario alemán · Palma',
+    t2_q:'"Lo que más me convenció fue su honestidad desde el principio. Me dijeron exactamente qué iban a hacer, cuánto iba a costar y cuánto podría obtener. Y cumplieron."',
+    t2_a:'S. Williams',t2_o:'Propietaria británica · Calvià',
+    t3_q:'"Tenía dudas sobre invertir en reformas sin saber si recuperaría el dinero. El análisis fue tan claro que la decisión fue fácil. Vendimos un 27% por encima del precio base."',
+    t3_a:'K. Brunner',t3_o:'Propietario austriaco · Sóller',
+    ct_tag:'Contacto',ct_h2:'Solicita tu análisis<br><em>gratuito</em>',
+    ct_sub:'Analizamos tu propiedad sin compromiso y te decimos exactamente cuánto valor adicional podemos generar, qué mejoras proponemos y cuáles serían los números de la operación.',
+    ct_wa:'WhatsApp directo',
+    f_name:'Nombre *',f_phone:'Teléfono *',f_email:'Email *',f_loc:'Ubicación de la propiedad',f_sit:'Situación actual',f_msg:'Mensaje (opcional)',f_submit:'Solicitar análisis gratuito',
+    ph_name:'Tu nombre',ph_email:'tu@email.com',ph_loc:'Ej: Palma, Calvià, Sóller…',ph_msg:'Cuéntanos algo sobre tu propiedad…',
+    sit0:'Selecciona una opción',sit1:'Llevo meses sin vender',sit2:'He recibido ofertas por debajo del precio',sit3:'Quiero vender próximamente',sit4:'Solo quiero saber el potencial',
+    footer_copy:'© 2025 Elite Revalue · Todos los derechos reservados',fp:'Privacidad',fl:'Aviso Legal',fc:'Cookies',
+    wa_tooltip:'Escríbenos por WhatsApp',wa_msg:'Hola%2C%20me%20gustar%C3%ADa%20solicitar%20un%20an%C3%A1lisis%20gratuito%20de%20mi%20propiedad.',proc_bg:'PROCESO',
+    toast_ok:'Mensaje enviado. Te contactamos en menos de 24h.',toast_err_f:'Completa los campos obligatorios.',toast_err_e:'Introduce un email válido.',
+    btn_sending:'Enviando…',btn_sent:'✦ Enviado'
+  },
+  en:{
+    nav_home:'Home',nav_process:'Process',nav_model:'Model',nav_about:'About',nav_cases:'Cases',nav_contact:'Contact',nav_cta:'Get free analysis',
+    hero_tag:'Mallorca · Premium Property Revaluation',
+    hero_h1:'Your property<br>is worth <em>more</em><br>than you think',
+    hero_sub:'We analyse your property, execute targeted improvements and sell it above market price. No upfront cost. We simply share the added value we create together.',
+    hero_cta1:'Request free analysis',hero_cta2:'See how it works',
+    stat1:'Average value increase',stat2:'Average time to sell',stat3:'No upfront cost',scroll:'Discover',
+    proc_tag:'The process',proc_h2:'Four steps to the<br><em>real value</em> of your property',
+    proc_sub:'A structured, transparent method designed to maximise the value of your Mallorca property in the market.',
+    s1_h:'Property assessment',s1_p:'We evaluate your property and establish a realistic base price from actual market data. No inflated estimates, no false expectations.',
+    s2_h:'Revaluation plan',s2_p:'We define exactly which improvements to make, what they will cost, and how much additional value each one will generate.',
+    s3_h:'Execution & presentation',s3_p:'We coordinate and carry out the works. We prepare the property to make an immediate impact on the right buyer.',
+    s4_h:'Sale & profit share',s4_p:'We manage the sale at the target price. The increase in value is shared between the owner and Elite Revalue.',
+    mod_tag:'The model',mod_h2:'We win when<br><em>you win</em>',
+    mod_sub:'We charge no upfront fees. Our return depends directly on the additional value we generate for you. That keeps us completely aligned with your interests.',
+    mod_quote:'If we do not sell above the base price, <span>we earn nothing</span>. That simple.',
+    c1_h:'Base price analysis',c1_p:'We set the real market value using actual comparable sales in Mallorca. No optimistic guesswork.',
+    c2_h:'Improvement execution',c2_p:'Only renovations with a proven return. The owner finances, we manage and deliver to a premium standard.',
+    c3_h:'Target price',c3_p:'An achievable sale price backed by real data. We do not deal in wishful thinking.',
+    c4_h:'Value share',c4_p:'The difference between base price and final sale price is shared as agreed upfront.',
+    n1:'Average value increase',n2:'Average time to sale',n3:'Upfront cost to owner',n4:'Interest alignment',
+    ab_tag:'About us',ab_h2:'A team aligned<br>with <em>your outcome</em>',
+    ab_sub:'We are property revaluation specialists with real experience in the Mallorca market. We are not a traditional agency. We are a strategic partner that only benefits when you get more.',
+    av1_h:'Radical honesty',av1_p:'If the base price does not add up or the deal has no real margin, we say so before we start.',
+    av2_h:'Data, not opinions',av2_p:'Every decision is based on real comparable sales and current market data. We never work with optimistic estimates.',
+    av3_h:'Flawless execution',av3_p:'We manage the entire process from start to finish. The owner does not need to worry about a thing.',
+    ab_manifesto:'"The Mallorca property market holds enormous potential. But that potential only materialises with the right strategy, the right improvements, and the presentation <span>the buyer expects to see.</span>"',
+    ap1_h:'Local market',ap1_p:'Deep knowledge of the Mallorca market and its highest-demand areas for international buyers.',
+    ap2_h:'International insight',ap2_p:'We understand the German, British and Scandinavian buyer. We present each property for them.',
+    ap3_h:'Financial precision',ap3_p:'Every deal is rigorously analysed before we commit. If the numbers do not work, we do not proceed.',
+    ap4_h:'Speed',ap4_p:'No unnecessary bureaucracy. Fast analysis, clear decision, prompt execution.',
+    cs_tag:'Success stories',cs_h2:'Real deals,<br><em>concrete</em> results',
+    cs_sub:'Every operation starts with an honest assessment and ends with a sale that exceeds the owner\'s expectations.',
+    badge_sold:'Sold',
+    loc1:'Palma de Mallorca · Eixample',ct1:'3-bedroom apartment',
+    loc2:'Calvià · Santa Ponça',ct2:'Villa with pool',
+    loc3:'Sóller · Historic centre',ct3:'Renovated townhouse',
+    cn_base:'Base price',cn_inv:'Investment',cn_sale:'Final sale',
+    cd1:'Kitchen renovation, updated bathrooms and full home staging. Sold in 67 days to German buyers.',
+    cd2:'Full exterior renovation, landscaping and interior refresh. British buyer. 94 days on market.',
+    cd3:'Restoration of original features, new kitchen and terrace. Austrian buyer. 78 days to completion.',
+    cs_disclaimer:'* Representative cases based on Mallorca market operations. Specific data will be provided in your personalised analysis.',
+    ts_tag:'Testimonials',ts_h2:'What our<br><em>owners</em> say',
+    t1_q:'"My property had been on the market for eight months. After working with Elite Revalue, we sold in under three months at a price we never expected to achieve."',
+    t1_a:'M. Hoffmann',t1_o:'German owner · Palma',
+    t2_q:'"What convinced me most was their honesty from the start. They told me exactly what they would do, what it would cost and what I could expect. And they delivered."',
+    t2_a:'S. Williams',t2_o:'British owner · Calvià',
+    t3_q:'"I had doubts about investing in renovations without knowing if I would get the money back. The analysis was so clear the decision was easy. We sold 27% above the base price."',
+    t3_a:'K. Brunner',t3_o:'Austrian owner · Sóller',
+    ct_tag:'Contact',ct_h2:'Request your free<br><em>analysis</em>',
+    ct_sub:'We assess your property with no obligation and tell you exactly how much additional value we can generate, which improvements we recommend, and what the numbers look like.',
+    ct_wa:'Message us on WhatsApp',
+    f_name:'Name *',f_phone:'Phone *',f_email:'Email *',f_loc:'Property location',f_sit:'Current situation',f_msg:'Message (optional)',f_submit:'Request free analysis',
+    ph_name:'Your name',ph_email:'your@email.com',ph_loc:'e.g. Palma, Calvià, Sóller…',ph_msg:'Tell us about your property…',
+    sit0:'Select an option',sit1:'My property has been listed for months',sit2:'I have received offers below my asking price',sit3:'I am planning to sell soon',sit4:'I just want to know the potential',
+    footer_copy:'© 2025 Elite Revalue · All rights reserved',fp:'Privacy',fl:'Legal Notice',fc:'Cookies',
+    wa_tooltip:'Message us on WhatsApp',wa_msg:'Hello%2C%20I%27d%20like%20to%20request%20a%20free%20property%20analysis.',proc_bg:'PROCESS',
+    toast_ok:'Message sent. We will be in touch within 24 hours.',toast_err_f:'Please complete all required fields.',toast_err_e:'Please enter a valid email address.',
+    btn_sending:'Sending…',btn_sent:'✦ Sent'
+  }
+};
+
+let lang = 'es';
+
+function setLang(l){
+  lang=l;
+  const t=T[l];
+  document.documentElement.lang=l;
+  ['langEs','langEn'].forEach(id=>document.getElementById(id).classList.toggle('active',id===('lang'+l.toUpperCase())));
+  ['mobileLangEs','mobileLangEn'].forEach(id=>document.getElementById(id).classList.toggle('active',id===('mobileLang'+l.toUpperCase())));
+  document.querySelectorAll('[data-key]').forEach(el=>{if(t[el.dataset.key]!==undefined)el.innerHTML=t[el.dataset.key]});
+  document.querySelectorAll('[data-ph]').forEach(el=>{if(t[el.dataset.ph]!==undefined)el.placeholder=t[el.dataset.ph]});
+  const waMsg=`https://wa.me/34600000000?text=${t.wa_msg}`;
+  document.getElementById('waFloat').href=waMsg;
+  document.getElementById('waLink').href=waMsg;
+  document.getElementById('waTooltip').textContent=t.wa_tooltip;
+  document.querySelector('.how').setAttribute('data-bg',t.proc_bg);
+}
+
+// CURSOR
+const cur=document.getElementById('cursor'),ring=document.getElementById('cursorRing');
+let mx=0,my=0,rx=0,ry=0;
+if(!window.matchMedia('(hover:none)').matches){
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'});
+  (function loop(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(loop)})();
+  document.querySelectorAll('a,button,input,textarea,select').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{cur.style.transform='translate(-50%,-50%) scale(2)';ring.style.width='60px';ring.style.height='60px'});
+    el.addEventListener('mouseleave',()=>{cur.style.transform='translate(-50%,-50%) scale(1)';ring.style.width='36px';ring.style.height='36px'});
+  });
+}
+
+// NAV
+const nav=document.getElementById('mainNav');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>60));
+
+// MOBILE MENU
+const hbg=document.getElementById('hamburger'),mm=document.getElementById('mobileMenu');
+function toggleMobile(){hbg.classList.toggle('open');mm.classList.toggle('open');document.body.style.overflow=mm.classList.contains('open')?'hidden':''}
+function closeMobile(){hbg.classList.remove('open');mm.classList.remove('open');document.body.style.overflow=''}
+
+// SCROLL ANIM
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('visible'),parseInt(e.target.dataset.delay)||0)}),{threshold:0.15});
+document.querySelectorAll('.step').forEach((el,i)=>{el.dataset.delay=i*120;obs.observe(el)});
+
+// TOAST
+function showToast(msg,err=false){
+  const t=document.getElementById('toast');
+  document.getElementById('toastMsg').textContent=msg;
+  t.style.borderColor=err?'#e05555':'var(--gold)';
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),4500);
+}
+
+// FORM
+function handleSubmit(e){
+  e.preventDefault();
+  const t=T[lang];
+  const nombre=document.getElementById('nombre').value.trim();
+  const tel=document.getElementById('telefono').value.trim();
+  const email=document.getElementById('email').value.trim();
+  const btn=document.getElementById('submitBtn');
+  if(!nombre||!tel||!email){showToast(t.toast_err_f,true);return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showToast(t.toast_err_e,true);return}
+  btn.disabled=true;btn.textContent=t.btn_sending;
+  setTimeout(()=>{
+    btn.textContent=t.btn_sent;
+    showToast(t.toast_ok);
+    document.getElementById('contactForm').reset();
+    setTimeout(()=>{btn.disabled=false;btn.textContent=T[lang].f_submit},5000);
+  },1400);
+}
+</script>
+
+
+</body></html>
